@@ -1,4 +1,4 @@
-# Proyecto de investigacion
+# Introduccion
 Dentro del mundo de la programacion existen varias forma en las que un desarrollador puede programar, por ejemplo, Programacion orientada a objetos, programacion reactiva, etc. En el presente proyecto se va a analizar una metodo de programacion llamado "Programacion Concurrente", en el cual se va a presentar informacion acerca de este tema junto con un ejemplo sobre como funciona el mismo.
 
  
